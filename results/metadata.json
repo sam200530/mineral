@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "temperature": 0.05000487264180311,
+  "alpha": 0.1,
+  "conformal_threshold": 6.106226635438361e-14,
+  "specimens_conformal": 24,
+  "classes": [
+    "calcite",
+    "chlorite",
+    "gypsum",
+    "hematite",
+    "kaolinite",
+    "muscovite"
+  ],
+  "rows": 576
+}
